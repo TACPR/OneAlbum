@@ -1,0 +1,21 @@
+{
+  "client_id": "71aafa3b-2346-417f-85ec-d5592c6b33e6",
+  "authorization_user_agent": "DEFAULT",
+  "redirect_uri": "msauth://com.onealbum.app/zBMgW1WtsDhwGTvfkvFPSohYofU%3D",
+  "account_mode": "SINGLE",
+  "broker_redirect_uri_registered": false,
+  "authorities": [
+    {
+      "type": "AAD",
+      "audience": {
+        "type": "AzureADandPersonalMicrosoftAccount",
+        "tenant_id": "common"
+      }
+    }
+  ],
+  "logging": {
+    "pii_enabled": false,
+    "log_level": "WARNING",
+    "logcat_enabled": false
+  }
+}

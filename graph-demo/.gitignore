@@ -1,0 +1,7 @@
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+graph-demo.properties
+*.iml

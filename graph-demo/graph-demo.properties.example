@@ -1,0 +1,4 @@
+msal.clientId=
+msal.signatureHash=
+# Optional Android package already registered in Entra
+msal.applicationId=
